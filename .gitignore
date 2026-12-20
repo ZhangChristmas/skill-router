@@ -1,0 +1,13 @@
+# Publish only the skill itself. Generated data (catalog/: your installed-skill list,
+# cards, preferences, routing history) and local test sets stay on this machine.
+/*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/SKILL.md
+!/agents/
+!/references/
+!/scripts/
+__pycache__/
+*.pyc

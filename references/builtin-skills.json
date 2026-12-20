@@ -1,0 +1,19 @@
+{
+ "note": "Claude Code / desktop-app bundled skills that have no SKILL.md on disk. Descriptions copied from the session's skill listing (2026-12). During init, reconcile with the skills you can actually see in your own listing; register new ones with `sr.py external`.",
+ "skills": [
+  {"name": "dataviz", "description": "Use whenever you are about to create ANY chart, graph, plot, dashboard, or data visualization, in any medium (HTML/React artifact, inline SVG, matplotlib/plotly/d3/Recharts code, rendered PNG, Slack). Read before writing chart code, choosing chart colors, building a stat tile / KPI row, or laying out a dashboard. Design-system-agnostic method: form heuristic, color formula with validator, mark specs, interaction rules; consistent light/dark, accessible palettes. Triggers: chart, graph, plot, data viz, visualization, dashboard, analytics, categorical colors, sequential/diverging palette, stat tile, sparkline, heatmap, legend, axis, tooltip."},
+  {"name": "update-config", "description": "Configure the Claude Code harness via settings.json: automated behaviors ('from now on when X', 'whenever X', 'before/after X') require hooks; also permissions (allow X, add permission), env vars (set X=Y), hook troubleshooting, any changes to settings.json / settings.local.json."},
+  {"name": "keybindings-help", "description": "Customize Claude Code keyboard shortcuts: rebind keys, add chord bindings, modify ~/.claude/keybindings.json."},
+  {"name": "code-review", "description": "Review the current diff, or a PR number/branch/path target, for correctness bugs (plus broken CLAUDE.md rules and cleanups) at an effort level low..max. --comment posts inline PR comments, --fix applies findings to the working tree."},
+  {"name": "simplify", "description": "Review the changed code for reuse, simplification, efficiency, and altitude cleanups, then apply the fixes. Quality only - not a bug hunt (use code-review for bugs)."},
+  {"name": "security-review", "description": "Complete a security review of the pending changes on the current branch."},
+  {"name": "fewer-permission-prompts", "description": "Scan transcripts for common read-only Bash and MCP tool calls, then add a prioritized allowlist to project .claude/settings.json to reduce permission prompts."},
+  {"name": "loop", "description": "Run a prompt or slash command on a recurring interval (e.g. /loop 5m /foo), or self-paced; for recurring tasks, polling status, running something repeatedly. Not for one-off tasks."},
+  {"name": "schedule", "description": "Create, update, list, or run cloud scheduled tasks (routines): a cloud agent on a cron schedule or once at a set time ('run this once at 3pm', 'remind me tomorrow')."},
+  {"name": "claude-api", "description": "Reference for the Claude API / Anthropic SDK: model ids, pricing, params, streaming, tool use, MCP, agents, prompt caching, token counting, model migration; for building LLM apps, agents, RAG, tool definitions with Claude."},
+  {"name": "workflow-authoring", "description": "Reference for writing a Workflow tool script (multi-agent orchestration: agent/parallel/pipeline API, resume, quality patterns, worked examples)."},
+  {"name": "run", "description": "Launch and drive this project's app to see a change working: run, start, or screenshot the app, confirm a change works in the real app (CLI, server, TUI, Electron, browser-driven, library)."},
+  {"name": "plugin-authoring", "description": "Make a mod for Claude's own interface or behaviour: theme, panel or pane beside the chat, band, status line, toast, slash command, or hook on tool calls; make, change or debug a mod or its hooks module."},
+  {"name": "init", "description": "Initialize a new CLAUDE.md file with codebase documentation."}
+ ]
+}
